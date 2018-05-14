@@ -4,6 +4,8 @@ Important to use the same [reference](https://commerce-reporting.com/results/tra
 So from now on we refer to Contribution Margin III as margin. \
 ## margin = Contribution Margin III
 
+## The reward function
+Please join the discussion \
 So if we define the _reward = Sales * margin \
 will this work or do we have to do something like. \
 per listing view \
