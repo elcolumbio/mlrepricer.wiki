@@ -8,10 +8,13 @@ So from now on we refer to Contribution Margin III as margin.
 Please join the discussion \
 So if we define the _reward = Sales * margin \
 will this work or do we have to do something like. \
-per listing view \
+per listing view, per hour
 ```python
 est = 22 # estimated sales in the actual hour
 act = 11 # actual sales we do
 marketshare = act/est = 0.5
 reward = marketshare * avg(margin)
 ```
+The latter has multiple advantages.
+Like sales have a peak during the day.
+And you are competing so your potential is better described by market share.
