@@ -1,7 +1,7 @@
 ## How to calculate margin?
 We can use Contribution Margin III.__
 Important to use the same [reference](https://commerce-reporting.com/results/transaction-metrics/). \
-So from now on we refer to Contribution Margin III as margin. \
+So from now on we refer to Contribution Margin III as margin.
 ## margin = Contribution Margin III
 
 ## The reward function
