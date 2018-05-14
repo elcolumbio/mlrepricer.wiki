@@ -1,1 +1,1 @@
-[[https://innotrade24.com/index.php/s/RR9WWwGgFJGXjTL/preview|alt=pricevolatility]]
+![](https://innotrade24.com/index.php/s/RR9WWwGgFJGXjTL)
