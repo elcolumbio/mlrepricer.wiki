@@ -5,4 +5,4 @@ There are two important files:
 - database.py
 - schemas.py
 
-We have a Jupyter Notebook databaseandschemas which we use as docs.
+We have a Jupyter Notebook [databaseandschemas](https://github.com/elcolumbio/mlrepricer/blob/master/jupyter/databaseandschema.ipynb) which we use as docs.
