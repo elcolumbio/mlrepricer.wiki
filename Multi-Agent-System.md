@@ -42,3 +42,5 @@ training data are those 30 mio games from the previos step
 They now could use any of those networks and do quite ok.
 But they combine the value network and the policy network with a monte carlo tree search.
 Also they play a random game till the end.
+
+They frame the upcoming problems as intersection of Game Theory, Machine Learning and Cognitive Science.
