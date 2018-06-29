@@ -11,6 +11,9 @@ Challenges
 - Learning while others are learning  
 source: https://youtu.be/yE62Zwhmzi8?t=9m40s
 
+### Multi agent soccer game,
+the [paper](https://pdfs.semanticscholar.org/49da/57cf2900cd50d64a6d63d45e1bccd454fcbb.pdf).
+Under 5. is explained it makes sense to invert the Gradients for executing boundaries.
 
 # Go AI from Deepmind
 The state is the position on the board.  
