@@ -5,7 +5,12 @@ toplevel keys:
 
 ## asin-key like 'B01J670I36'
 Sorted sets in the format: (timestamp, unparsed message)
-Example how to iterate over every single message:
+
+
+## key 'updated_asins'
+A Set where the values are Asins.
+
+Example how to iterate over every key:
 ```python3
 result = []
 for asin in r.scan_iter():
@@ -16,6 +21,3 @@ for asin in r.scan_iter():
         for newasin in r.sscan_iter('updated_asins'):
             print(newasin)
 ```
-
-## key 'updated_asins'
-A Set where the values are Asins.
