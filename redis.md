@@ -1,7 +1,7 @@
 ## redis data structure
 toplevel keys:
 - for every asin we make a key
-- 'updated_asins' we track new changes, where we have to process them
+- 'updated_asins' we track the latest changes, those we have to process.
 
 ## asin-key like 'B01J670I36'
 Sorted sets in the format: (timestamp, unparsed message)
