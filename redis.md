@@ -10,7 +10,8 @@ Sorted sets in the format: (timestamp, unparsed message)
 ## key 'updated_asins'
 A Set where the values are Asins.
 
-Example how to iterate over every key:
+## Examples:
+How to iterate over every key:
 ```python3
 result = []
 for asin in r.scan_iter():
