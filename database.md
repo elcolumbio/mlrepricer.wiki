@@ -1,3 +1,8 @@
+Our default database choice is Redis.
+
+## Alternative is any flavour of SQL (which sql alchemy supports).
+
+work in progress:
 You should be able to use whatever SQL you want.
 And set it up in 1 minute.
 
